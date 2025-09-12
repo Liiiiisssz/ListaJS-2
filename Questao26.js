@@ -20,4 +20,5 @@ function converserMorse(entrada){
     ).join(" ");
 }
 
+
 console.log(converserMorse(morse));
